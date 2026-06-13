@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — MobileHub</title>
+<meta name="description" content="Get in touch with MobileHub. Visit our store, drop us an email, or call our support team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="mh-nav">
+  <div class="container-xxl d-flex align-items-center gap-3">
+    <a href="index.html" class="mh-brand"><span class="dot"></span>MobileHub</a>
+    <button class="navbar-toggler d-lg-none ms-auto icon-btn" data-bs-toggle="collapse" data-bs-target="#mhNav"><i class="bi bi-list"></i></button>
+    <div class="collapse navbar-collapse d-lg-flex mx-lg-auto" id="mhNav">
+      <ul class="navbar-nav flex-row flex-wrap gap-1 mx-lg-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="d-flex align-items-center gap-2 ms-auto ms-lg-0">
+      <button id="cartOpenBtn" class="icon-btn"><i class="bi bi-bag"></i><span class="cart-count" style="display:none">0</span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="container-xxl">
+    <span class="section-eyebrow">Contact</span>
+    <h1>Let's talk smartphones.</h1>
+    <p>Questions about a product, your order, or partnerships — our team usually responds within 24 hours.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container-xxl">
+    <div class="row g-4 mb-5">
+      <div class="col-md-4 fade-up"><div class="contact-card"><div class="ico"><i class="bi bi-envelope"></i></div><h6 style="font-weight:700">Email</h6>sales@mobilehub.com<p class="text-muted mb-0"><br></p></div></div>
+      <div class="col-md-4 fade-up"><div class="contact-card"><div class="ico"><i class="bi bi-telephone"></i></div><h6 style="font-weight:700">Phone</h6>+91 90000 12345<p class="text-muted mb-0"><br></p></div></div>
+      <div class="col-md-4 fade-up"><div class="contact-card"><div class="ico"><i class="bi bi-geo-alt"></i></div><h6 style="font-weight:700">Address</h6>MobileHub Flagship Store<br>Race Course Road, Coimbatore, TN 641018<p class="text-muted mb-0"></p></div></div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-6 fade-up">
+        <div class="filter-panel" style="position:static">
+          <h3 style="font-weight:800;letter-spacing:-.02em" class="mb-1">Send us a message</h3>
+          <p class="text-muted mb-4">Fill out the form and we'll get back to you.</p>
+          <form onsubmit="handleContact(event)">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label small text-muted">Name</label><input required type="text" class="form-control" placeholder="Your name"></div>
+              <div class="col-md-6"><label class="form-label small text-muted">Email</label><input required type="email" class="form-control" placeholder="you@example.com"></div>
+              <div class="col-12"><label class="form-label small text-muted">Subject</label><input required type="text" class="form-control" placeholder="How can we help?"></div>
+              <div class="col-12"><label class="form-label small text-muted">Message</label><textarea required rows="5" class="form-control" placeholder="Type your message..."></textarea></div>
+              <div class="col-12"><button class="btn btn-mh w-100">Send message <i class="bi bi-send ms-1"></i></button></div>
+            </div>
+          </form>
+          <div class="social-row mt-4">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 fade-up">
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31318.7!2d76.96!3d11.0168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQ29pbWJhdG9yZQ!5e0!3m2!1sen!2sin!4v1700000000000" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-4"><a href="index.html" class="mh-brand mb-3"><span class="dot"></span>MobileHub</a><p class="mt-3">Premium smartphone store with flagship phones from Apple, Samsung, Xiaomi and OnePlus.</p></div>
+      <div class="col-6 col-lg-2"><h6>Shop</h6><a href="products.html">All phones</a><a href="compare.html">Compare phones</a><a href="brands.html">All brands</a></div>
+      <div class="col-6 col-lg-2"><h6>Company</h6><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <div class="col-6 col-lg-2"><h6>Support</h6><a href="#">Help</a><a href="#">Warranty</a></div>
+      <div class="col-6 col-lg-2"><h6>Legal</h6><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 MobileHub. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<div id="cartBackdrop" class="cart-backdrop"></div>
+<aside id="cartDrawer" class="cart-drawer">
+  <div class="cart-head"><h5 class="mb-0"><i class="bi bi-bag me-2"></i>Your Cart</h5><button id="cartCloseBtn" class="btn-close"></button></div>
+  <div id="cartBody" class="cart-body"></div>
+  <div id="cartFoot" class="cart-foot" style="display:none">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <button class="btn btn-mh w-100">Checkout <i class="bi bi-arrow-right ms-1"></i></button>
+  </div>
+</aside>
+
+<div class="modal fade" id="detailsModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MobileHub — Premium Smartphones from Apple, Samsung, Xiaomi & OnePlus</title>
+<meta name="description" content="Discover the latest flagship smartphones at MobileHub. Shop iPhone 16, Galaxy S25, Xiaomi 15, OnePlus 13 and more with premium service and fast delivery.">
+<meta property="og:title" content="MobileHub — Premium Smartphone Store">
+<meta property="og:description" content="Flagship smartphones from Apple, Samsung, Xiaomi and OnePlus. Compare, shop and unbox your next phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="mh-nav">
+  <div class="container-xxl d-flex align-items-center gap-3">
+    <a href="index.html" class="mh-brand"><span class="dot"></span>MobileHub</a>
+    <button class="navbar-toggler d-lg-none ms-auto icon-btn" data-bs-toggle="collapse" data-bs-target="#mhNav"><i class="bi bi-list"></i></button>
+    <div class="collapse navbar-collapse d-lg-flex mx-lg-auto" id="mhNav">
+      <ul class="navbar-nav flex-row flex-wrap gap-1 mx-lg-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="d-flex align-items-center gap-2 ms-auto ms-lg-0">
+      <a href="products.html" class="icon-btn d-none d-sm-inline-flex"><i class="bi bi-search"></i></a>
+      <button id="cartOpenBtn" class="icon-btn"><i class="bi bi-bag"></i><span class="cart-count" style="display:none">0</span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO CAROUSEL -->
+<div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5500">
+  <div class="carousel-indicators">
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="hero-slide s1">
+        <div class="container-xxl hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <span class="eyebrow">New · Apple Intelligence</span>
+              <h1 class="hero-title">iPhone 16 Pro.<br><span class="accent">Built for brilliance.</span></h1>
+              <p class="hero-sub">Titanium design, A18 Pro chip, and the most advanced camera system ever on iPhone — now at MobileHub.</p>
+              <div class="d-flex gap-2 flex-wrap">
+                <a href="products.html" class="btn btn-mh">Shop now <i class="bi bi-arrow-right ms-1"></i></a>
+                <a href="brands.html?brand=Apple" class="btn btn-ghost">Explore Apple</a>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-2.jpg" alt="iPhone 16 Pro" class="hero-img img-fluid" onerror="this.onerror=null;this.src='https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-1.jpg'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="hero-slide s2">
+        <div class="container-xxl hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <span class="eyebrow">Galaxy AI · S25 Series</span>
+              <h1 class="hero-title">Galaxy S25 Ultra.<br><span class="accent">Beyond intelligent.</span></h1>
+              <p class="hero-sub">A 200MP camera, integrated S Pen experience and a 6.9" QHD+ display powered by Snapdragon 8 Elite for Galaxy.</p>
+              <div class="d-flex gap-2 flex-wrap">
+                <a href="products.html" class="btn btn-mh">Pre-order</a>
+                <a href="brands.html?brand=Samsung" class="btn btn-ghost">Explore Samsung</a>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-2.jpg" alt="Galaxy S25 Ultra" class="hero-img img-fluid" onerror="this.onerror=null;this.src='https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="hero-slide s3">
+        <div class="container-xxl hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <span class="eyebrow">Xiaomi · Leica Optics</span>
+              <h1 class="hero-title">Xiaomi 15.<br><span class="accent">Master every shot.</span></h1>
+              <p class="hero-sub">A compact flagship co-engineered with Leica, powered by Snapdragon 8 Elite and a brilliant 1.5K display.</p>
+              <div class="d-flex gap-2 flex-wrap">
+                <a href="products.html" class="btn btn-mh">Buy Xiaomi 15</a>
+                <a href="brands.html?brand=Xiaomi" class="btn btn-ghost">Explore Xiaomi</a>
+              </div>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-2.jpg" alt="Xiaomi 15" class="hero-img img-fluid" onerror="this.onerror=null;this.src='https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-1.jpg'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BRANDS STRIP -->
+<section class="py-4" style="padding:3rem 0;border-bottom:1px solid var(--border)">
+  <div class="container-xxl">
+    <div class="row row-cols-2 row-cols-md-4 g-3">
+      <div class="col"><a href="brands.html?brand=Apple" class="brand-card d-block fade-up"><div class="brand-logo"><i class="bi bi-apple"></i>
+        </div><div class="brand-count">Apple · 2 phones</div>
+      </a>
+      
+    </div>
+      <div class="col"><a href="brands.html?brand=Samsung" class="brand-card d-block fade-up">
+        <div class="brand-logo">SAMSUNG</div><div class="brand-count">Galaxy · 2 phones</div></a></div>
+      <div class="col"><a href="brands.html?brand=Xiaomi" class="brand-card d-block fade-up"><div class="brand-logo" style="color:#ff6700">MI</div><div class="brand-count">Xiaomi · 2 phones</div></a></div>
+      <div class="col"><a href="brands.html?brand=OnePlus" class="brand-card d-block fade-up"><div class="brand-logo" style="color:#eb0028">1+</div><div class="brand-count">OnePlus · 2 phones</div></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section>
+  <div class="container-xxl">
+    <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4">
+      <div class="fade-up">
+        <div class="section-eyebrow">Featured</div>
+        <h2 class="section-title">Flagships of the year</h2>
+        <p class="section-sub mb-0">Hand-picked premium phones with cutting-edge cameras, displays and performance.</p>
+      </div>
+      <a href="products.html" class="btn btn-outline-mh">View all <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+    <div id="featuredGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 fade-up"></div>
+  </div>
+</section>
+
+<!-- LATEST -->
+<section style="padding-top:0">
+  <div class="container-xxl">
+    <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4">
+      <div class="fade-up">
+        <div class="section-eyebrow">Just landed</div>
+        <h2 class="section-title">Latest launches</h2>
+        <p class="section-sub mb-0">Fresh arrivals from your favorite brands, in stock and ready to ship.</p>
+      </div>
+      <a href="products.html" class="btn btn-outline-mh">Shop all <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+    <div id="latestGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 fade-up"></div>
+  </div>
+</section>
+
+<!-- BRAND SHOWCASE -->
+<section style="padding-top:0">
+  <div class="container-xxl">
+    <div class="section-eyebrow fade-up">Brand spotlight</div>
+    <h2 class="section-title fade-up mb-4">Powered by the best</h2>
+    <div class="row g-4">
+      <div class="col-lg-6 fade-up">
+        <div class="brand-banner apple">
+          <div class="flex-grow-1">
+            <div class="eyebrow">Apple</div>
+            <h3 style="font-weight:800;letter-spacing:-.02em">iPhone 16 Pro</h3>
+            <p class="text-secondary mb-3" style="color:#bbb!important">Titanium. A18 Pro. Camera Control.</p>
+            <a href="brands.html?brand=Apple" class="btn btn-mh">Explore</a>
+          </div>
+          <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-1.jpg" alt="iPhone">
+        </div>
+      </div>
+      <div class="col-lg-6 fade-up">
+        <div class="brand-banner samsung">
+          <div class="flex-grow-1">
+            <div class="eyebrow">Samsung</div>
+            <h3 style="font-weight:800;letter-spacing:-.02em">Galaxy S25 Ultra</h3>
+            <p class="text-secondary mb-3" style="color:#bbb!important">200MP camera with Galaxy AI.</p>
+            <a href="brands.html?brand=Samsung" class="btn btn-mh">Explore</a>
+          </div>
+          <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s25-ultra-sm-s938-1.jpg" alt="Galaxy">
+        </div>
+      </div>
+      <div class="col-lg-6 fade-up">
+        <div class="brand-banner xiaomi">
+          <div class="flex-grow-1">
+            <div class="eyebrow">Xiaomi</div>
+            <h3 style="font-weight:800;letter-spacing:-.02em">Xiaomi 15</h3>
+            <p class="text-secondary mb-3" style="color:#ffd9b8!important">Leica optics. Compact flagship.</p>
+            <a href="brands.html?brand=Xiaomi" class="btn btn-ghost">Explore</a>
+          </div>
+          <img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-15-1.jpg" alt="Xiaomi">
+        </div>
+      </div>
+      <div class="col-lg-6 fade-up">
+        <div class="brand-banner oneplus">
+          <div class="flex-grow-1">
+            <div class="eyebrow">OnePlus</div>
+            <h3 style="font-weight:800;letter-spacing:-.02em">OnePlus 13</h3>
+            <p class="text-secondary mb-3" style="color:#ffb8b8!important">Hasselblad cameras. Never Settle.</p>
+            <a href="brands.html?brand=OnePlus" class="btn btn-ghost">Explore</a>
+          </div>
+          <img src="https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-13-2.jpg" alt="OnePlus">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section style="padding-top:0">
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-6 fade-up">
+        <div class="promo-card alt">
+          <div class="eyebrow" style="border-color:rgba(255,255,255,.4);color:#fff">Limited offer</div>
+          <h3 class="promo-title mt-2">Up to ₹15,000 off on flagship trade-in</h3>
+          <p>Exchange your old smartphone and unlock instant savings on any new device.</p>
+          <a href="products.html" class="btn btn-ghost" style="background:#000">Claim offer</a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="promo-card">
+          <i class="bi bi-truck" style="font-size:1.8rem;color:var(--brand)"></i>
+          <h3 class="promo-title mt-3">Free express delivery</h3>
+          <p class="text-muted mb-0">On every order above ₹999, shipped in 24h.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fade-up">
+        <div class="promo-card">
+          <i class="bi bi-shield-check" style="font-size:1.8rem;color:var(--brand)"></i>
+          <h3 class="promo-title mt-3">2-year warranty</h3>
+          <p class="text-muted mb-0">Extended brand warranty + free pickup service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section style="padding-top:0">
+  <div class="container-xxl">
+    <div class="section-eyebrow fade-up">Loved by customers</div>
+    <h2 class="section-title fade-up mb-4">Real reviews. Real upgrades.</h2>
+    <div class="row g-4">
+      <div class="col-md-4 fade-up">
+        <div class="value-card">
+          <div class="d-flex gap-1 mb-3" style="color:#f5a623"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"Switched to the iPhone 16 Pro from MobileHub. Delivery was lightning fast and packaging was premium."</p>
+          <div class="d-flex align-items-center gap-2 mt-3"><div class="team-avatar" style="width:38px;height:38px;font-size:.9rem">A</div><div><strong>Aarav S</strong><br>
+            Hyderabad<div class="text-muted small"></div></div></div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="value-card">
+          <div class="d-flex gap-1 mb-3" style="color:#f5a623"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"The compare feature helped me pick between S25 Ultra and OnePlus 13. Clean side-by-side specs — super useful."</p>
+          <div class="d-flex align-items-center gap-2 mt-3"><div class="team-avatar" style="width:38px;height:38px;font-size:.9rem">P</div><div><strong>Priya R</strong>
+          <br>
+            Chennai
+            </div></div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="value-card">
+          <div class="d-flex gap-1 mb-3" style="color:#f5a623"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <p>"Best price on the Xiaomi 15 and a smooth checkout. The site looks straight out of a flagship brand store."</p>
+          <div class="d-flex align-items-center gap-2 mt-3"><div class="team-avatar" style="width:38px;height:38px;font-size:.9rem">K</div><div><strong>Karthik V</strong>
+            <br>
+            Coimbatore
+            </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container-xxl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a href="index.html" class="mh-brand mb-3"><span class="dot"></span>MobileHub</a>
+        <p class="mt-3">Premium smartphone store with flagship phones from Apple, Samsung, Xiaomi and OnePlus. Compare, shop and upgrade with confidence.</p>
+        <div class="social-row">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2"><h6>Shop</h6><a href="products.html">All phones</a><a href="brands.html?brand=Apple">Apple</a><a href="brands.html?brand=Samsung">Samsung</a><a href="brands.html?brand=Xiaomi">Xiaomi</a><a href="brands.html?brand=OnePlus">OnePlus</a></div>
+      <div class="col-6 col-lg-2"><h6>Company</h6><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="#">Careers</a><a href="#">Press</a></div>
+      <div class="col-6 col-lg-2"><h6>Support</h6><a href="#">Help center</a><a href="#">Order status</a><a href="#">Warranty</a><a href="#">Returns</a></div>
+      <div class="col-6 col-lg-2"><h6>Legal</h6><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+    </div>
+    <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+      <span>© 2026 MobileHub. All rights reserved.</span>
+      <span>Secure shopping • Fast delivery • Premium support</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div id="cartBackdrop" class="cart-backdrop"></div>
+<aside id="cartDrawer" class="cart-drawer">
+  <div class="cart-head">
+    <h5 class="mb-0"><i class="bi bi-bag me-2"></i>Your Cart</h5>
+    <button id="cartCloseBtn" class="btn-close"></button>
+  </div>
+  <div id="cartBody" class="cart-body"></div>
+  <div id="cartFoot" class="cart-foot" style="display:none">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <button class="btn btn-mh w-100">Checkout <i class="bi bi-arrow-right ms-1"></i></button>
+  </div>
+</aside>
+
+<!-- MODALS -->
+<div class="modal fade" id="detailsModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"></div></div></div>
+<div class="modal fade" id="compareModal" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content"></div></div></div>
+
+<!-- COMPARE BAR -->
+<div id="compareBar" class="compare-bar">
+  <div class="d-flex align-items-center gap-2"><div class="compare-slot"></div><div class="compare-slot"></div></div>
+  <span class="text-muted small d-none d-sm-inline">Pick 2 phones</span>
+  <button class="btn btn-mh btn-sm" onclick="goCompare()" disabled>Compare Now</button>
+  <button class="btn btn-ghost btn-sm" onclick="resetCompare()"><i class="bi bi-x"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
